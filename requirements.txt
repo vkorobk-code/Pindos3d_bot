@@ -1,0 +1,7 @@
+aiogram
+aiohttp
+gradio_client
+trimesh
+numpy
+scipy
+fast-simplification
